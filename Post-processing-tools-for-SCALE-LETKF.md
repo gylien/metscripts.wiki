@@ -1,4 +1,4 @@
-## Convert the SCALE-LETKF outputs to GrADS files
+### Convert the SCALE-LETKF outputs to GrADS files
 
 * **Set up the Python environment to the location of the Python script library**
 
